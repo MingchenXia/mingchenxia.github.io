@@ -3,7 +3,11 @@ layout: default
 title: Errata and counterexamples in mathematical literature
 ---
 
-<style>.site-nav { display: none; }</style>
+<style>
+  .site-nav { display: none; }
+  #main_content > h1 { color: #304d46; text-shadow: none; }
+  #main_content > h1::before { content: none; }
+</style>
 
 # Errata and counterexamples in mathematical literature
 
