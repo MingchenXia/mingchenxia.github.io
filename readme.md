@@ -96,9 +96,7 @@ I am interested in <a href="https://github.com/MingchenXia?tab=repositories">vib
 
 ## Research
 
->Errare humanum est.
-
-All my preprints can be found on arXiv. See [my Google Scholar page](https://scholar.google.se/citations?user=1GbYhEMAAAAJ) as well. All my mathematical works starting from July 2026 rely on AI.
+All my mathematical works starting from July 2026 rely on AI.
 
 <nav class="research-tags" aria-label="Research sections">
   <a href="mathematical-errata.html">Errata and counterexamples</a>
