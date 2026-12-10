@@ -17,8 +17,6 @@ I maintain a repository documenting more than 2,000 errors in the mathematical l
 
   > **Abstract.** A degenerating cubic family has one divergent fixed-point multiplier and three bounded ones, so it violates both alternatives of Favre's multiplier dichotomy as stated for every period. We also construct a polynomial skew product with a critical two-cycle whose one-step degree ratio is nonintegral and whose return ratio is integral. Every point in its invariant set over $\mathbb{C}((z))$ is rigid of multiplicity dividing four, and multiplicity four occurs. The proof confines all even-step preimages of zero in a rescaled coordinate to one quartic Puiseux field.
 
-  > This is the first paper in a series of eight dealing with counterexamples in complex dynamics.
-
 - [Energy and genericity in adelic equidistribution](Errata/02-adelic-equidistribution.pdf)
 
   > **Abstract.** We give quantitative and qualitative counterexamples to stated adelic equidistribution bounds. A circle probability detects the global height coefficient and the local place weight separately. At cardinality one the formulas can give a negative radicand or zero error with nonzero discrepancy. An alternating sequence of torsion sets shows that an infinite union alone does not ensure equidistribution.
