@@ -2,7 +2,7 @@
 
 ## About Me
 
-I was a mathematician and then a <span class="term-tooltip" tabindex="0" role="term" aria-describedby="vibe-mathematician-definition">vibe mathematician<span class="term-tooltip__content" id="vibe-mathematician-definition" role="tooltip"><strong>vibe mathematician</strong>A mathematician who uses AI instead of the human brain to do mathematics.</span></span><a class="section-jump" href="#vibe-math" aria-label="Jump to Vibe math" title="Jump to Vibe math">↓</a> at the <a href="https://en.igp.ustc.edu.cn/main.htm">Institute of Geometry and Physics</a> in <a href="https://en.wikipedia.org/wiki/Hefei">Hefei</a>. <span class="scratch-secret" tabindex="0" role="note" aria-label="Hidden note">主业是乳法。</span>
+I was a mathematician before getting wiped out by AI. <span class="scratch-secret" tabindex="0" role="note" aria-label="Hidden note">主业是乳法。</span>
 
 
 - In 2022, I obtained my PhD degree at <a href="https://www.chalmers.se/sv/Sidor/default.aspx">Chalmers Tekniska Högskola</a> in <span class="term-tooltip term-tooltip--sweden" tabindex="0" role="term" aria-describedby="sweden-definition">Sweden<span class="term-tooltip__content" id="sweden-definition" role="tooltip"><strong>Sweden</strong>A Scandinavian country. It is not Switzerland.</span></span> under the supervision of Robert Berman.
