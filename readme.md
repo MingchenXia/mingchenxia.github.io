@@ -40,8 +40,6 @@ I am interested in <a href="https://github.com/MingchenXia?tab=repositories">vib
 - [Singularities in global pluripotential theory](Lectures/SGPT_final.pdf) ([source code](https://github.com/MingchenXia/SGPT), [Lean formalization](https://github.com/MingchenXia/SGPT-lean)). Accepted by Springer's LNM series in May 2026.
 
 > Lecture notes for my course at Zhejiang university in the spring of 2024.
->
-> À un mathématicien français : Il y a plus d’une façon d’écrire les mathématiques. Si mon livre ne vous plaît pas, vous pouvez tout simplement arrêter de le lire, au lieu de continuer à faire des commentaires absurdes.
 
 ### Non-Archimedean geometry
 
