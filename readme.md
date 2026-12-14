@@ -17,9 +17,7 @@ Email: <xiamingchen2008@gmail.com>
   <img src="Pictures/Fier.jpg" alt="France">
 </div>
 
-[Where I stand on AI and mathematics](ai-and-mathematics.html)
-
-I am interested in <a href="https://github.com/MingchenXia?tab=repositories">vibe coding</a> and Lean4 for the moment. I am working on formalising papers in complex geometry and pluripotential theory with Lean4.
+I am interested in machine learning for the moment.
 
 <section class="content-section content-section--lecture" aria-labelledby="lecture-notes" markdown="1">
 
