@@ -2,11 +2,10 @@
 
 ## About Me
 
-I was a mathematician before getting wiped out by AI. <span class="scratch-secret" tabindex="0" role="note" aria-label="Hidden note">主业是乳法。</span>
+I was a mathematician. <span class="scratch-secret" tabindex="0" role="note" aria-label="Hidden note">主业是乳法。</span>
 
 
 - In 2022, I obtained my PhD degree at <a href="https://www.chalmers.se/sv/Sidor/default.aspx">Chalmers Tekniska Högskola</a> in <span class="term-tooltip term-tooltip--sweden" tabindex="0" role="term" aria-describedby="sweden-definition">Sweden<span class="term-tooltip__content" id="sweden-definition" role="tooltip"><strong>Sweden</strong>A Scandinavian country. It is not Switzerland.</span></span> under the supervision of Robert Berman.
-- Afterwards, I was a <a href="https://kaw.wallenberg.org/en/mingchen-xia">Wallenberg postdoc</a> from 2022 to 2025. In 2023 and 2024 I applied for the <span class="term-tooltip term-tooltip--cnrs" tabindex="0" role="term" aria-describedby="cnrs-definition"><a href="https://www.cnrs.fr/fr/actualite/le-cnrs-lance-avec-mistral-ai-un-outil-dia-generative-securise-mis-disposition-de-ses">CNRS</a><span class="term-tooltip__content" id="cnrs-definition" role="tooltip"><strong>CNRS</strong>An outdated French research institution that prohibits the use of any AI that is actually useful.</span></span> position twice without getting a single interview.
 
 Email: <xiamingchen2008@gmail.com> 
 
