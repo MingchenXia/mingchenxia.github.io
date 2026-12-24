@@ -9,13 +9,6 @@ I was a mathematician. <span class="scratch-secret" tabindex="0" role="note" ari
 
 Email: <xiamingchen2008@gmail.com> 
 
-<div class="about-note">
-  <blockquote>
-    <p>Good to know before contacting me:<br>1. Je refuse de <span class="term-tooltip" tabindex="0" role="term" aria-describedby="contribuer-definition">contribuer<span class="term-tooltip__content" id="contribuer-definition" role="tooltip"><strong>contribuer</strong>En tant que    rapporteur et auteur</span></span> aux revues françaises.<br>2. My given name is Mingchen instead of Xia, Xiam, Mincheng, Minchen or Mingcheng. And I am male.<br>3. Preferred languages: Chinese > English or French. Ich versuche, mein Deutsch zu verbessern. Du kannst mir gern auf Hochdeutsch schreiben, wenn es dich nicht stört, Antworten auf holprigem Deutsch zu bekommen.</p>
-  </blockquote>
-  <img src="Pictures/Fier.jpg" alt="France">
-</div>
-
 I am interested in machine learning for the moment.
 
 <section class="content-section content-section--lecture" aria-labelledby="lecture-notes" markdown="1">
