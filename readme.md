@@ -43,6 +43,9 @@ I am interested in machine learning for the moment.
 
 > Lecture notes for my course at USTC in the fall of 2026.
 
+- [Midterm examination](Lectures/CG-Midterm.pdf) ([solutions](Lectures/CG-Midterm-Solutions.pdf)).
+- [Final examination](Lectures/CG-Final.pdf) ([solutions](Lectures/CG-Final-Solutions.pdf)).
+
 </section>
 
 ## Beamers
