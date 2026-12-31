@@ -39,12 +39,9 @@ I am interested in machine learning for the moment.
 
 ### Complex geometry
 
-- [Lectures on complex geometry](Lectures/CG.pdf) and [Sample papers](Lectures/CG_papers.pdf) for the final presentation.
+- [Lectures on complex geometry](Lectures/CG.pdf), [midterm exam](Lectures/CG-Midterm.pdf) ([solutions](Lectures/CG-Midterm-Solutions.pdf)), [final exam](Lectures/CG-Final.pdf) ([solutions](Lectures/CG-Final-Solutions.pdf)), and [sample papers](Lectures/CG_papers.pdf) for the final presentation.
 
 > Lecture notes for my course at USTC in the fall of 2026.
-
-- [Midterm examination](Lectures/CG-Midterm.pdf) ([solutions](Lectures/CG-Midterm-Solutions.pdf)).
-- [Final examination](Lectures/CG-Final.pdf) ([solutions](Lectures/CG-Final-Solutions.pdf)).
 
 </section>
 
