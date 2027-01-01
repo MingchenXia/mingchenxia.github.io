@@ -2,14 +2,14 @@
 
 ## About Me
 
-I was a mathematician. <span class="scratch-secret" tabindex="0" role="note" aria-label="Hidden note">主业是乳法。</span>
+I was a mathematician. I am interested in machine learning and AI infra for the moment. <span class="scratch-secret" tabindex="0" role="note" aria-label="Hidden note">主业是乳法。</span>
 
 
 - In 2022, I obtained my PhD degree at <a href="https://www.chalmers.se/sv/Sidor/default.aspx">Chalmers Tekniska Högskola</a> in <span class="term-tooltip term-tooltip--sweden" tabindex="0" role="term" aria-describedby="sweden-definition">Sweden<span class="term-tooltip__content" id="sweden-definition" role="tooltip"><strong>Sweden</strong>A Scandinavian country. It is not Switzerland.</span></span> under the supervision of Robert Berman.
 
 Email: <xiamingchen2008@gmail.com> 
 
-I am interested in machine learning for the moment.
+
 
 <section class="content-section content-section--lecture" aria-labelledby="lecture-notes" markdown="1">
 
